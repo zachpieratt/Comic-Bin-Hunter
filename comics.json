@@ -1,0 +1,137 @@
+{
+  "Uncanny X-Men Vol.1": {
+    "keys": [
+      {
+        "issueNumber": 142,
+        "keyIssue": true,
+        "keyDesc": "Death of Storm, Days of Future Past"
+      },
+      {
+        "issueNumber": 155,
+        "keyIssue": true,
+        "keyDesc": "First Brood, first N'Rill'lree"
+      },
+      {
+        "issueNumber": 164,
+        "keyIssue": true,
+        "keyDesc": "First Binary"
+      },
+      {
+        "issueNumber": 166,
+        "keyIssue": true,
+        "keyDesc": "First Lockheed"
+      },
+      {
+        "issueNumber": 168,
+        "keyIssue": true,
+        "keyDesc": "First Madelyne Pryor"
+      },
+      {
+        "issueNumber": 169,
+        "keyIssue": true,
+        "keyDesc": "First Ariel, Callisto, Sunder, Plague"
+      },
+      {
+        "issueNumber": 171,
+        "keyIssue": true,
+        "keyDesc": "First Rogue as an X-Men. First Soulsword for Illyana"
+      },
+      {
+        "issueNumber": 179,
+        "keyIssue": true,
+        "keyDesc": "First Leech, Healer"
+      },
+      {
+        "issueNumber": 184,
+        "keyIssue": true,
+        "keyDesc": "First Forge, Naze"
+      },
+      {
+        "issueNumber": 212,
+        "keyIssue": true,
+        "keyDesc": "First Iconic Battle Wolverine vs Sabretooth"
+      },
+      {
+        "issueNumber": 220,
+        "keyIssue": true,
+        "keyDesc": "First Adversary (Full)"
+      },
+      {
+        "issueNumber": 221,
+        "keyIssue": true,
+        "keyDesc": "Firwst Mister Sinister (Nathaniel Essex)"
+      },
+      {
+        "issueNumber": 234,
+        "keyIssue": true,
+        "keyDesc": "First Goblin Queen (Madelyne Pryor), Iconic Wolverine Cover"
+      },
+      {
+        "issueNumber": 235,
+        "keyIssue": true,
+        "keyDesc": "First Punchout, Hawkshaw, Pipeline, Jennifer Ransome"
+      },
+      {
+        "issueNumber": 241,
+        "keyIssue": true,
+        "keyDesc": "Origin of Goblin Queen (Madelyne Pryor)"
+      },
+      {
+        "issueNumber": 244,
+        "keyIssue": true,
+        "keyDesc": "First Jubilee"
+      },
+      {
+        "issueNumber": 241,
+        "keyIssue": true,
+        "keyDesc": "Iconic Wolverine Cover Artwork"
+      },
+      {
+        "issueNumber": 256,
+        "keyIssue": true,
+        "keyDesc": "First Kwannon, Iconic Costime of Psylocke Ninja Costume"
+      },
+      {
+        "issueNumber": 266,
+        "keyIssue": true,
+        "keyDesc": "First Gambit"
+      },
+      {
+        "issueNumber": 269,
+        "keyIssue": true,
+        "keyDesc": "First Charles Xavier (Skrull), First Rogue Savage Land Costume"
+      },
+      {
+        "issueNumber": 282,
+        "keyIssue": true,
+        "keyDesc": "Firwst Lucas Bishop, Molcolm, Randall, Bantam"
+      },
+      {
+        "issueNumber": 301,
+        "keyIssue": true,
+        "keyDesc": "First Siena Blaze"
+      },
+      {
+        "issueNumber": 303,
+        "keyIssue": true,
+        "keyDesc": "Death of Illyana Rasputin"
+      },
+      {
+        "issueNumber": 390,
+        "keyIssue": true,
+        "keyDesc": "Death of Piotr Rasputin (Colossus)"
+      }
+    ],
+    "neededIssues": [
+      171,
+      193,
+      234,
+      241
+    ]
+  },
+  "Silver Sable and the Wild Pack": {
+    "keys": [
+    ],
+    "neededIssues": [18, 23, 25, 35]
+  }
+}
