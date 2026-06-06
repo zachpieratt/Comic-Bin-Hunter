@@ -133,5 +133,60 @@
     "keys": [
     ],
     "neededIssues": [18, 23, 25, 35]
+  },
+  "X-Force Vol. 1": {
+    "keys": [
+      {
+        "issueNumber": 2,
+        "keyIssue": true,
+        "keyDesc": "First Weapon X (Garrison Kane)"
+      },
+      {
+        "issueNumber": 8,
+        "keyIssue": true,
+        "keyDesc": "First Domino (Neena Thurman), Grizzly, Hammer, Origin of Cable"
+      },
+      {
+        "issueNumber": 116,
+        "keyIssue": true,
+        "keyDesc": "First Doop, U-Go Girl, ANarchist, Zeitgeist, Plazm, La Nuit, Battering Ram, Gin Genie, Coach"
+      }
+    ],
+    "neededIssues": [15]
+  },
+  "Dazzler Vol. 1": {
+    "keys": [
+      {
+        "issueNumber": 1,
+        "keyIssue": true,
+        "keyDesc": "First Carter Blaire, Stevie Wildfire, Bella Blaire"
+      },
+      {
+        "issueNumber": 33,
+        "keyIssue": false,
+        "keyDesc": "Iconic Michael Jackson Thriller Cover"
+      }
+    ],
+    "neededIssues": [3, 10, 30]
+  },
+  "The Transformers (1984)": {
+    "keys": [
+      {
+        "issueNumber": 1,
+        "keyIssue": true,
+        "keyDesc": "First Optimus Prime, Megatron, Bumblebee, Jazz, Cliffjumper, Starscream, + More"
+      },
+      {
+        "issueNumber": 5,
+        "keyIssue": true,
+        "keyDesc": "First Josie Beller, G. B. Blackrock, Iconic Shockwave cover art."
+      },
+      {
+        "issueNumber": 8,
+        "keyIssue": true,
+        "keyDesc": "First Dinobots"
+      }
+    ],
+    "neededIssues": [3,4,12,18,19,21,22,24,26,27,28,29,30,31,32,33,34,35,36,37,38,38,40,41,42.43,44,46,47,48,49,50,51,52,53,54,55,56.57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80]
   }
 }
