@@ -1,6 +1,18 @@
 import json
-import flet as ft
-from rapidfuzz import process, fuzz
+
+try:
+    import flet as ft
+except Exception:
+    print("Missing dependency 'flet'. Install dependencies with:")
+    print("  pip install -r requirements.txt")
+    raise SystemExit(1)
+
+try:
+    from rapidfuzz import process, fuzz
+except Exception:
+    print("Missing dependency 'rapidfuzz'. Install dependencies with:")
+    print("  pip install -r requirements.txt")
+    raise SystemExit(1)
 
 def main(page: ft.Page):
     page.title = "Comic Bin Hunter"
@@ -114,10 +126,12 @@ def main(page: ft.Page):
 
     # Build Page
     page.add(
+        ft.Container(height=30),
         ft.Text("🔍 Bin Hunter & Want List", size=24, weight=ft.FontWeight.BOLD),
         ft.Row([search_input, search_button], alignment=ft.MainAxisAlignment.CENTER, wrap=True),
         ft.Divider(height=20),
         results_column
     )
 
-ft.run(main)
+if __name__ == "__main__":
+    ft.run(main)
